@@ -7,6 +7,8 @@ adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
 ## [Não publicado]
 
+## [0.2.0] - 2026-12-20
+
 ### Painel da bandeja redesenhado com barras em largura total
 
 - O painel da bandeja adota cards arredondados em grafite neutro (um por provedor) e
@@ -301,6 +303,7 @@ adota [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 - Configuração `tokenbar.refreshInterval` (15–3600 s, padrão 60).
 - Persistência do último snapshot no `globalState`, para o indicador já abrir com número.
 
-[Não publicado]: https://github.com/n3tf4c3/tokenbar/compare/v0.1.1...HEAD
+[Não publicado]: https://github.com/n3tf4c3/tokenbar/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/n3tf4c3/tokenbar/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/n3tf4c3/tokenbar/releases/tag/v0.1.1
 [0.1.0]: https://github.com/n3tf4c3/tokenbar/releases/tag/v0.1.0

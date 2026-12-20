@@ -93,8 +93,8 @@ projeto com `tray\tokenbar.ps1 -PreviewPath`, a partir de um snapshot sintético
   esse atalho e registra a tarefa no lugar dele.
 - Eventos e erros da bandeja ficam em `%LOCALAPPDATA%\tokenbar\tray.log`.
 
-> O número é o percentual **usado** na janela, igual ao `/usage` do Claude Code. As faixas
-> de cor são verde abaixo de 70%, âmbar a partir de 70% e vermelho a partir de 90%.
+> O número é o percentual **usado** na janela, igual ao `/usage` do Claude Code. As barras
+> e o ícone usam azul no uso normal e vermelho a partir de 90%.
 
 O painel compacto mostra as barras, percentuais e tempo até a renovação. Como ele é
 desenhado, e não montado com controles, o mesmo conteúdo vai em texto para leitores de
